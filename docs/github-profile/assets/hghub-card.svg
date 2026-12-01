@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300">
+<defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#0A1A18"/><stop offset="1" stop-color="#27463A"/></linearGradient><linearGradient id="b"><stop stop-color="#B7F29A" stop-opacity=".58"/><stop offset="1" stop-color="#4BC6A1" stop-opacity=".08"/></linearGradient></defs>
+<rect width="720" height="300" rx="24" fill="url(#a)"/>
+<path d="M560 62l99 57v114l-99 57-99-57V119z" transform="translate(0 -24)" fill="url(#b)" stroke="#C6F6B0" stroke-opacity=".5" stroke-width="2"/>
+<path d="M506 125h108M560 72v108M522 161l38-31 38 31" fill="none" stroke="#D9FFD0" stroke-width="3" stroke-opacity=".74"/>
+<g fill="#F1FFF0" font-family="Arial,Helvetica,sans-serif"><text x="50" y="90" font-size="17" letter-spacing="4" fill="#B7F29A">CLIENT / TYPESCRIPT</text><text x="48" y="151" font-size="42" font-weight="700">HGHUB</text><text x="50" y="192" font-size="22" fill="#C6F6B0">YellowFruit client project</text><text x="50" y="247" font-size="15" fill="#C8D8C2">FORK-BASED PROJECT</text></g>
+</svg>
