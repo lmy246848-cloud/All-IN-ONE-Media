@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300">
+<defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#17121D"/><stop offset="1" stop-color="#543044"/></linearGradient><linearGradient id="b"><stop stop-color="#FFA6C7" stop-opacity=".52"/><stop offset="1" stop-color="#FFC477" stop-opacity=".1"/></linearGradient></defs>
+<rect width="720" height="300" rx="24" fill="url(#a)"/>
+<circle cx="560" cy="145" r="105" fill="url(#b)" stroke="#FFB9D0" stroke-opacity=".55" stroke-width="2"/>
+<path d="M510 145c28-54 72-54 100 0-28 54-72 54-100 0z" fill="none" stroke="#FFD8E8" stroke-width="3"/>
+<path d="M560 85v120M500 145h120" stroke="#FFD8E8" stroke-opacity=".5"/>
+<g fill="#FFF4F8" font-family="Arial,Helvetica,sans-serif"><text x="50" y="90" font-size="17" letter-spacing="4" fill="#FFB7D1">MEDIA / READING</text><text x="48" y="151" font-size="42" font-weight="700">ALL-IN-ONE MEDIA</text><text x="50" y="192" font-size="22" fill="#FFD0DF">Anime · Manga · Novels</text><text x="50" y="247" font-size="15" fill="#E5C1D0">FORK-BASED PROJECT</text></g>
+</svg>
