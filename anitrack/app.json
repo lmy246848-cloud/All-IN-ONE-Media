@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "AniTrack",
+    "slug": "anitrack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.lmy246848.anitrack"
+    },
+    "plugins": []
+  }
+}
