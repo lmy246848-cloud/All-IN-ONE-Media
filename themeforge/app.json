@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "ThemeForge",
+    "slug": "themeforge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.lmy246848.themeforge"
+    },
+    "plugins": []
+  }
+}
