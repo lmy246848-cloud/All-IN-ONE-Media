@@ -1,0 +1,1 @@
+const{contextBridge,ipcRenderer}=require('electron');contextBridge.exposeInMainWorld('wallpaper',{pickFolder:()=>ipcRenderer.invoke('pick-folder'),setWallpaper:p=>ipcRenderer.invoke('set-wallpaper',p)});
