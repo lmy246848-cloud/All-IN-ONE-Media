@@ -135,6 +135,10 @@ class LauncherActivity : Activity() {
         }
     }
 
+    private fun withAlpha(color: Int, alpha: Int): Int {
+        return Color.argb(alpha, Color.red(color), Color.green(color), Color.blue(color))
+    }
+
     private fun blend(first: Int, second: Int, amount: Float): Int {
         val inverse = 1f - amount
         return Color.rgb(
@@ -146,6 +150,8 @@ class LauncherActivity : Activity() {
 
     private fun updateSystemBars() {
         val p = palette()
+        window.addFlags(WindowManager.LayoutParams.FLAG_SHOW_WALLPAPER)
+        window.setBackgroundDrawable(android.graphics.drawable.ColorDrawable(Color.TRANSPARENT))
         window.statusBarColor = p.background
         window.navigationBarColor = p.background
         window.decorView.systemUiVisibility = 0
@@ -164,7 +170,7 @@ class LauncherActivity : Activity() {
         return LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setPadding(dp(16), dp(15), dp(16), dp(15))
-            background = rounded(p.surface, 22, blend(p.accent, p.surface, 0.70f))
+            background = rounded(withAlpha(p.surface, 218), 22, withAlpha(blend(p.accent, p.surface, 0.70f), 190))
         }
     }
 
@@ -198,7 +204,7 @@ class LauncherActivity : Activity() {
             setTextColor(if (filled) p.background else p.text)
             setPadding(dp(14), dp(12), dp(14), dp(12))
             background = rounded(
-                if (filled) p.accent else p.surfaceRaised,
+                if (filled) withAlpha(p.accent, 240) else withAlpha(p.surfaceRaised, 224),
                 15,
                 if (filled) 0 else blend(p.accent, p.surfaceRaised, 0.68f)
             )
@@ -231,7 +237,11 @@ class LauncherActivity : Activity() {
             setPadding(dp(17), dp(10), dp(17), dp(10))
             background = GradientDrawable(
                 GradientDrawable.Orientation.TL_BR,
-                intArrayOf(p.background, blend(p.background, p.surface, 0.45f), p.background)
+                intArrayOf(
+                    withAlpha(p.background, 190),
+                    withAlpha(blend(p.background, p.surface, 0.45f), 205),
+                    withAlpha(p.background, 190)
+                )
             )
         }
 
@@ -246,7 +256,7 @@ class LauncherActivity : Activity() {
         header.addView(brand, LinearLayout.LayoutParams(0, -2, 1f))
         val settings = text("⚙", 23f, p.accent, true).apply {
             gravity = Gravity.CENTER
-            background = rounded(p.surface, 16)
+            background = rounded(withAlpha(p.surface, 220), 16)
             setOnClickListener { activeTab = "style"; render() }
         }
         header.addView(settings, LinearLayout.LayoutParams(dp(46), dp(44)))
@@ -283,7 +293,7 @@ class LauncherActivity : Activity() {
         val p = palette()
         val tab = text(label, 11f, if (selected) p.background else p.muted, true).apply {
             gravity = Gravity.CENTER
-            background = if (selected) rounded(p.accent, 13) else rounded(Color.TRANSPARENT, 13)
+            background = if (selected) rounded(withAlpha(p.accent, 240), 13) else rounded(Color.TRANSPARENT, 13)
             setOnClickListener {
                 activeTab = id
                 render()
