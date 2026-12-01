@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">lmy246848-cloud — Build, explore, create</title>
+<desc id="desc">A dark teal glass-inspired developer banner with abstract glowing rings and geometric accents.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#07151B"/>
+    <stop offset=".52" stop-color="#0B2930"/>
+    <stop offset="1" stop-color="#102B36"/>
+  </linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#B7FFF3" stop-opacity=".36"/>
+    <stop offset=".48" stop-color="#45D5C7" stop-opacity=".08"/>
+    <stop offset="1" stop-color="#8A9CFF" stop-opacity=".2"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#A9FFF0"/>
+    <stop offset="1" stop-color="#6D9DFB"/>
+  </linearGradient>
+  <radialGradient id="glow">
+    <stop offset="0" stop-color="#58E7D0" stop-opacity=".25"/>
+    <stop offset="1" stop-color="#58E7D0" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+    <path d="M34 0H0V34" fill="none" stroke="#B7FFF3" stroke-opacity=".07" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="28" fill="url(#grid)"/>
+<ellipse cx="920" cy="170" rx="310" ry="210" fill="url(#glow)" filter="url(#blur)"/>
+<g opacity=".9">
+  <circle cx="942" cy="170" r="112" fill="url(#glass)" stroke="#B7FFF3" stroke-opacity=".44" stroke-width="2"/>
+  <circle cx="942" cy="170" r="82" fill="none" stroke="url(#line)" stroke-width="18" stroke-opacity=".78"/>
+  <circle cx="942" cy="170" r="48" fill="#071B22" fill-opacity=".55" stroke="#B7FFF3" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M864 92C916 40 1010 47 1064 101" fill="none" stroke="#E4FFFA" stroke-opacity=".58" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1017 255C961 290 889 277 853 235" fill="none" stroke="#6A9BFF" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="1090" cy="95" r="16" fill="#8BFFED" fill-opacity=".72"/>
+  <circle cx="820" cy="250" r="9" fill="#B1C4FF" fill-opacity=".8"/>
+  <path d="M1070 204l31 17-31 17-31-17z" fill="#89DCD6" fill-opacity=".2" stroke="#B7FFF3" stroke-opacity=".58"/>
+</g>
+<g fill="#DFFFF9" font-family="Arial,Helvetica,sans-serif">
+  <text x="82" y="100" font-size="17" letter-spacing="5" fill="#7FE9D8">DEVELOPER PROFILE</text>
+  <text x="78" y="178" font-size="64" font-weight="700" letter-spacing="-2">BUILD. EXPLORE.</text>
+  <text x="78" y="244" font-size="64" font-weight="700" letter-spacing="-2" fill="#82EBDD">CREATE.</text>
+  <text x="82" y="292" font-size="18" letter-spacing="1.4" fill="#B1CDC9">ANDROID · ANIME UI · MEDIA TOOLS · OPEN SOURCE</text>
+</g>
+<path d="M80 314H540" stroke="url(#line)" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+</svg>
