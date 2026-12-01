@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "NovelNest",
+    "slug": "novelnest",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.lmy246848.novelnest"
+    },
+    "plugins": []
+  }
+}
